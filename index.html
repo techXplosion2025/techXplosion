@@ -5,107 +5,80 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Event QR Codes</title>
 <style>
-  :root{
-    --bg: #0f1115;
-    --card: #161a22;
-    --text: #e8eef9;
-    --muted: #9aa6b2;
-    --accent: #4f8cff;
-    --ring: rgba(79, 140, 255, 0.35);
-  }
-  * { box-sizing: border-box; }
-  html, body { height: 100%; }
   body {
     margin: 0;
     font-family: system-ui, sans-serif;
-    background: radial-gradient(1200px 800px at 10% -20%, #182036 0%, transparent 60%) no-repeat,
-                radial-gradient(900px 600px at 110% 120%, #241c3a 0%, transparent 55%) no-repeat,
-                var(--bg);
-    color: var(--text);
-    line-height: 1.5;
-  }
-  header {
-    padding: 2.5rem 1rem 1rem;
+    background: #0f1115;
+    color: #fff;
     text-align: center;
   }
-  h1 {
-    margin: 0 0 .4rem;
-    font-size: clamp(1.4rem, 2.2vw + 1rem, 2.25rem);
-  }
-  p.sub { margin: 0; color: var(--muted); }
-  .wrapper { max-width: 1100px; margin: 0 auto; padding: 1rem 1.25rem 3rem; }
+  h1 { margin-top: 20px; }
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 1.25rem;
-    margin-top: 1.25rem;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    max-width: 1000px;
+    margin: auto;
   }
   .card {
-    background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
-    border: 1px solid rgba(255,255,255,.08);
-    border-radius: 18px;
-    padding: 1rem;
-    box-shadow: 0 8px 20px rgba(0,0,0,.35);
-    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    background: #161a22;
+    border-radius: 15px;
+    padding: 15px;
+    transition: transform .2s ease, box-shadow .2s ease;
   }
   .card:hover {
-    transform: translateY(-4px);
-    border-color: var(--ring);
-    box-shadow: 0 14px 30px rgba(0,0,0,.45), 0 0 0 6px var(--ring);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.4);
   }
   .card img {
-    display: block;
     width: 100%;
-    height: auto;
-    border-radius: 14px;
+    border-radius: 12px;
     background: #fff;
-    padding: .5rem;
+    padding: 8px;
   }
-  .card h3 {
-    margin: .85rem 0 0;
-    font-size: 1.05rem;
-    font-weight: 600;
-    text-align: center;
+  h3 {
+    margin-top: 12px;
+    font-size: 1.1rem;
   }
-  footer {
-    text-align: center; color: var(--muted);
-    padding: 1rem;
-    font-size: .95rem;
+  a {
+    text-decoration: none;
+    color: inherit;
   }
 </style>
 </head>
 <body>
-  <header>
-    <h1>Scan to Register / View Details</h1>
-    <p class="sub">All event QR codes in one place</p>
-  </header>
-  <main class="wrapper">
-    <section class="grid">
+  <h1>Event Registrations</h1>
+  <div class="grid">
 
-      <article class="card">
-        <img src="cultural.jpg" alt="Cultural Event QR" />
+    <a href="https://forms.gle/ZYZy2motrMD7gzc2A" target="_blank">
+      <div class="card">
+        <img src="cultural.jpg" alt="Cultural Event QR">
         <h3>Cultural Event</h3>
-      </article>
+      </div>
+    </a>
 
-      <article class="card">
-        <img src="gaming.jpg" alt="Gaming Event QR" />
+    <a href="https://forms.gle/EqMg3WQpPUbJyJj49" target="_blank">
+      <div class="card">
+        <img src="gaming.jpg" alt="Gaming Event QR">
         <h3>Gaming Event</h3>
-      </article>
+      </div>
+    </a>
 
-      <article class="card">
-        <img src="treasure.jpg" alt="Treasure Hunt QR" />
+    <a href="https://forms.gle/o6Up4ZtzbyiuW2qf8" target="_blank">
+      <div class="card">
+        <img src="treasure.jpg" alt="Treasure Hunt QR">
         <h3>Treasure Hunt</h3>
-      </article>
+      </div>
+    </a>
 
-      <article class="card">
-        <img src="coding.jpg" alt="Coding & Debugging QR" />
+    <a href="https://forms.gle/nyrqRyi8JxKkM2Fp7" target="_blank">
+      <div class="card">
+        <img src="coding.jpg" alt="Coding & Debugging QR">
         <h3>Coding & Debugging Competition</h3>
-      </article>
+      </div>
+    </a>
 
-    </section>
-  </main>
-  <footer>
-    © Your Fest 2025
-  </footer>
+  </div>
 </body>
 </html>
